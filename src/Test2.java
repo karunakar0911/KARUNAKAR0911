@@ -16,6 +16,6 @@ public class Test2 {
         Parent k4 = new Child();
         k4.karun();
         k2.karun();
-        k3.karun();
+        k3.karun();///karun
     }
 }
